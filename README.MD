@@ -9,10 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9pmkz4q2lmv7?hl=en-US&gl=US">
-    <img src="https://img.shields.io/badge/Microsoft-Store-blue?style=for-the-badge&logo=microsoft" alt="Download from Microsoft Store"/>
+  <a href="https://apps.microsoft.com/detail/9PMKZ4Q2LMV7?referrer=appbadge&mode=full">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/en-us%20light.svg">
+      <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get Shutter Shade from Microsoft"/>
+    </picture>
   </a>
-  &nbsp;
+</p>
+
+<p align="center">
   <a href="https://www.microsoft.com/">
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-lightgrey?style=for-the-badge&logo=windows" alt="Platform"/>
   </a>
@@ -50,15 +55,16 @@ Shutter Shade is engineered for peak performance and deep operating system integ
 
 ---
 
-##  Distribution & Licensing
-
-Shutter Shade is published as a managed application via **AltTab Technologies LLC**, utilizing **MSIX packaging** and **Microsoft Store In-App Purchases (`StoreContext`)** for secure, friction-free license validation and durable upgrades.
-
----
-
 ##  Get Shutter Shade
 
-* **[Download on the Microsoft Store](https://apps.microsoft.com/detail/9pmkz4q2lmv7?hl=en-US&gl=US)** *(Official Release)*
+* **[Get Shutter Shade from the Microsoft Store](https://apps.microsoft.com/detail/9PMKZ4Q2LMV7?referrer=appbadge&mode=full)**
+* Website: [alttabtech.com/shuttershade](https://alttabtech.com/shuttershade)
+* Support: [support@alttabtech.com](mailto:support@alttabtech.com)
+
+Shutter Shade is published by **AltTab Technologies LLC** on the Microsoft Store as an MSIX package, with Pro licensing through **Microsoft Store in-app purchases** (`StoreContext`).
 
 ---
+
 *Developed by [AltTab Technologies LLC](https://alttabtech.com)*
+
+*Microsoft and the Microsoft Store logo are trademarks of the Microsoft group of companies. Steam is a trademark of Valve Corporation. Epic Games Store is a trademark of Epic Games, Inc. Shutter Shade is not affiliated with or endorsed by these companies.*
